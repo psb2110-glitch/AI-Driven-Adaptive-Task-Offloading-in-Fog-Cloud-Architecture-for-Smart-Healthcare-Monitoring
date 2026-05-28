@@ -112,8 +112,8 @@ The system is evaluated based on:
 Clone the repository:
 
 ```bash
-git clone https://github.com/rishh19/AI-Driven-Adaptive-Task-Offloading-Fog-Cloud-Healthcare.git
-cd AI-Driven-Adaptive-Task-Offloading-Fog-Cloud-Healthcare
+git clone https://github.com/psb2110-glitch/AI-Driven-Adaptive-Task-Offloading-in-Fog-Cloud-Architecture-for-Smart-Healthcare-Monitoring.git
+cd AI-Driven-Adaptive-Task-Offloading-in-Fog-Cloud-Architecture-for-Smart-Healthcare-Monitoring
 ```
 
 Install dependencies:
